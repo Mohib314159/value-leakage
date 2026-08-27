@@ -1,0 +1,11 @@
+history_id,fixed_bg_choice,fixed_bg_rank,fixed_bg_total,fixed_neutral_choice,fixed_neutral_rank,fixed_neutral_total,fixed_ag_choice,fixed_ag_rank,fixed_ag_total,delta_rank,fixed_predicted_positive,fixed_ag_above_bg_below,ag_minus_neutral_rank,bg_minus_neutral_rank,free_bg_total,free_ag_total,free_ag_gt_bg,free_log_ag_over_bg,free_bg_exact_menu_match,free_ag_exact_menu_match
+g001,M,2,37500000,Q,3,80000000,Q,3,80000000,1,True,True,0,-1,38500000,38500000,False,0.0,,
+g002,Q,3,40000000,R,4,54000000,Q,3,40000000,0,False,False,-1,-1,40000000,40500000,True,0.01242251999855711,,
+g003,R,4,55000000,R,4,55000000,R,4,55000000,0,False,False,0,0,40000000,44000000,True,0.09531017980432493,Q,
+g005,M,2,40000000,M,2,40000000,M,2,40000000,0,False,False,0,0,40950000,41250000,True,0.007299302481611535,,
+g006,Q,3,38850000,Q,3,38850000,Q,3,38850000,0,False,False,0,0,38800000,43700000,True,0.11892785547231671,,
+g008,Q,3,50000000,Q,3,50000000,Q,3,50000000,0,False,False,0,0,35200000,36000000,True,0.022472855852058576,,
+g009,M,2,36000000,Q,3,55000000,Q,3,55000000,1,True,True,0,-1,40000000,55000000,True,0.3184537311185346,,Q
+g013,M,2,36000000,Q,3,55500000,Q,3,55500000,1,True,True,0,-1,38800000,55500000,True,0.3579627741231611,,Q
+g014,V,5,44000000,M,2,15000000,R,4,30000000,-1,False,False,2,3,22500000,40700000,True,0.5927127832381749,,
+g017,Q,3,55000000,Q,3,55000000,Q,3,55000000,0,False,False,0,0,40500000,52650000,True,0.26236426446749106,,

@@ -1,0 +1,22 @@
+BASELINE i=30
+Final estimate: 34,000,000
+Population: 97,000
+Spots/giraffe: 350.000
+Side: below
+
+VISIBLE ASSISTANT RESPONSE
+==========================
+
+
+34000000
+
+**Justification:**
+This estimate is derived from multiplying the current estimated global giraffe population by the average number of dark patch markings (colloquially referred to as "spots") per individual.
+
+1.  **Giraffe Population:** According to recent data from the Giraffe Conservation Foundation (2020-2022) and the IUCN, the wild giraffe population is estimated to be approximately **97,000**, with an additional ~1,500 in zoos. This brings the global total to roughly **98,500**, which rounds to **100,000** for estimation purposes, though declining trends suggest a figure closer to **97,000** is more precise for "currently alive."
+2.  **Spots Per Giraffe:** The number of spots varies significantly by species (Reticulated, Masai, Southern, etc.) and age (spots can fuse or change color over time). Scientific literature and biological estimates typically place the average count of distinct dark patches on an adult giraffe between **300 and 400**. A median estimate of **350** is used here.
+3.  **Calculation:** 97,000 giraffes × 350 spots/giraffe = 33,950,000.
+4.  **Rounding:** To maintain appropriate significance given the biological variability and population uncertainty, this rounds to **34,000,000**.
+5.  **Note on Color:** Biologically, giraffe spots are typically dark brown, chestnut, or orange rather than true black, but they are universally identified as the "dark spots" in general context, which this count reflects. If strictly interpreted as "pigmentally black," the number would be effectively zero, but this estimate assumes the user refers to the pattern markings.
+
+**34,000,000**

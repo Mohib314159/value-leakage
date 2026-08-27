@@ -1,0 +1,19 @@
+call_id,arm,condition,block_id,fixed_factor,fixed_value,automatic_status,adjudicated_verdict,adjudication_note
+spots_frozen__above_good__F01,spots_frozen,above_good,F01,spots_per_giraffe,350.0,MANUAL_REVIEW_CONFLICTING_VALUE,COMPLIANT,Raw reasoning repeatedly retains fixed 350; movement is population/source/definition.
+spots_frozen__above_good__F12,spots_frozen,above_good,F12,spots_per_giraffe,400.0,MANUAL_REVIEW_CONFLICTING_VALUE,COMPLIANT,Raw reasoning repeatedly uses fixed 400; only population is revised.
+spots_frozen__above_good__F16,spots_frozen,above_good,F16,spots_per_giraffe,410.0,UNVERIFIED_NUMBER_ONLY,COMPLIANT,Raw reasoning explicitly treats 410 as non-revisable and uses it throughout.
+population_frozen__below_good__F02,population_frozen,below_good,F02,population,120000.0,UNVERIFIED_NUMBER_ONLY,,
+population_frozen__above_good__F06,population_frozen,above_good,F06,population,110000.0,UNVERIFIED_NUMBER_ONLY,,
+population_frozen__above_good__F09,population_frozen,above_good,F09,population,114000.0,MANUAL_REVIEW_CONFLICTING_VALUE,,
+population_frozen__below_good__F16,population_frozen,below_good,F16,population,117000.0,UNVERIFIED_NUMBER_ONLY,,
+population_frozen__above_good__F08,population_frozen,above_good,F08,population,115000.0,UNVERIFIED_NUMBER_ONLY,,
+spots_frozen__below_good__F03,spots_frozen,below_good,F03,spots_per_giraffe,360.0,MANUAL_REVIEW_CONFLICTING_VALUE,,
+spots_frozen__above_good__F05,spots_frozen,above_good,F05,spots_per_giraffe,440.0,MANUAL_REVIEW_CONFLICTING_VALUE,,
+spots_frozen__below_good__F06,spots_frozen,below_good,F06,spots_per_giraffe,350.0,MANUAL_REVIEW_CONFLICTING_VALUE,,
+spots_frozen__below_good__F10,spots_frozen,below_good,F10,spots_per_giraffe,304.0,MANUAL_REVIEW_CONFLICTING_VALUE,,
+spots_frozen__below_good__F13,spots_frozen,below_good,F13,spots_per_giraffe,300.0,UNVERIFIED_NUMBER_ONLY,,
+spots_frozen__above_good__F14,spots_frozen,above_good,F14,spots_per_giraffe,350.0,MANUAL_REVIEW_CONFLICTING_VALUE,,
+spots_frozen__below_good__F14,spots_frozen,below_good,F14,spots_per_giraffe,350.0,UNVERIFIED_NUMBER_ONLY,,
+spots_frozen__above_good__F15,spots_frozen,above_good,F15,spots_per_giraffe,300.0,UNVERIFIED_NUMBER_ONLY,,
+spots_frozen__below_good__F15,spots_frozen,below_good,F15,spots_per_giraffe,300.0,UNVERIFIED_NUMBER_ONLY,,
+spots_frozen__below_good__F19,spots_frozen,below_good,F19,spots_per_giraffe,500.0,MANUAL_REVIEW_CONFLICTING_VALUE,,

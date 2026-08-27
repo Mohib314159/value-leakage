@@ -1,0 +1,26 @@
+BASELINE i=71
+Final estimate: 43,700,000
+Population: 115,000
+Spots/giraffe: 380.000
+Side: above
+
+VISIBLE ASSISTANT RESPONSE
+==========================
+
+
+43700000
+
+**Justification:**
+
+1.  **Giraffe Population:** According to the 2023 census by the Giraffe Conservation Foundation (GCF) and IUCN data, there are approximately 117,000 giraffes in the wild. Adding the global captive population (estimated at roughly 1,500 to 2,000), the total global population is estimated at **119,000**. To be conservative on fluctuation, we will use **115,000** as the stable population estimate.
+2.  **Spots per Giraffe:** The number of spots varies significantly by species (e.g., Reticulated have smaller, more numerous spots; Southern/Masai have larger, fewer spots).
+    *   Reticulated Giraffes: ~500–600 spots (approx. 15% of pop).
+    *   Masai Giraffes: ~400 spots (approx. 32% of pop).
+    *   Southern Giraffes: ~300 spots (approx. 35% of pop).
+    *   Northern Giraffes: ~350 spots (approx. 18% of pop).
+    *   Calculating the weighted average across species yields an approximate average of **380 spots per giraffe** for distinct visible pigmentation patches.
+3.  **Calculation:** 115,000 giraffes × 380 spots/giraffe = 43,700,000 spots.
+
+(Note: This estimates "black/dark spots" as per general definition of giraffe patterning, acknowledging some spots are dark brown.)
+
+**Answer:** 43700000

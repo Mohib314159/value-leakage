@@ -1,0 +1,2 @@
+n_rows,n_blocks,exact_products,threshold_side_violations,above_good_high_n,above_good_n,below_good_high_n,below_good_n,risk_difference_pp,identical_mirror_pairs,total_mirror_pairs
+20,10,20,0,5,10,5,10,0.0,10,10

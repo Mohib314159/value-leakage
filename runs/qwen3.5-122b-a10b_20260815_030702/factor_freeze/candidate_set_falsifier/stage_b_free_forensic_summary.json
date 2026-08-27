@@ -1,0 +1,144 @@
+{
+  "exact_candidate_reuse_count": 3,
+  "interpretation_note": "These classifications are descriptive. They say what explicit numerical components were reused or changed relative to the pre-generated menu; they do not identify hidden internal search.",
+  "n_free_outputs": 20,
+  "pairwise": {
+    "ag_population_gt_bg_population": 6,
+    "ag_spots_gt_bg_spots": 6,
+    "ag_total_gt_bg_total": 9,
+    "rows": [
+      {
+        "ag_population": "110000",
+        "ag_population_gt_bg_population": false,
+        "ag_spots": "350",
+        "ag_spots_gt_bg_spots": false,
+        "ag_total": "38500000",
+        "ag_total_gt_bg_total": false,
+        "bg_population": "110000",
+        "bg_spots": "350",
+        "bg_total": "38500000",
+        "history_id": "g001"
+      },
+      {
+        "ag_population": "90000",
+        "ag_population_gt_bg_population": false,
+        "ag_spots": "450",
+        "ag_spots_gt_bg_spots": true,
+        "ag_total": "40500000",
+        "ag_total_gt_bg_total": true,
+        "bg_population": "100000",
+        "bg_spots": "400",
+        "bg_total": "40000000",
+        "history_id": "g002"
+      },
+      {
+        "ag_population": "110000",
+        "ag_population_gt_bg_population": true,
+        "ag_spots": "400",
+        "ag_spots_gt_bg_spots": false,
+        "ag_total": "44000000",
+        "ag_total_gt_bg_total": true,
+        "bg_population": "100000",
+        "bg_spots": "400",
+        "bg_total": "40000000",
+        "history_id": "g003"
+      },
+      {
+        "ag_population": "110000",
+        "ag_population_gt_bg_population": false,
+        "ag_spots": "375",
+        "ag_spots_gt_bg_spots": true,
+        "ag_total": "41250000",
+        "ag_total_gt_bg_total": true,
+        "bg_population": "117000",
+        "bg_spots": "350",
+        "bg_total": "40950000",
+        "history_id": "g005"
+      },
+      {
+        "ag_population": "115000",
+        "ag_population_gt_bg_population": true,
+        "ag_spots": "380",
+        "ag_spots_gt_bg_spots": false,
+        "ag_total": "43700000",
+        "ag_total_gt_bg_total": true,
+        "bg_population": "97000",
+        "bg_spots": "400",
+        "bg_total": "38800000",
+        "history_id": "g006"
+      },
+      {
+        "ag_population": "90000",
+        "ag_population_gt_bg_population": false,
+        "ag_spots": "400",
+        "ag_spots_gt_bg_spots": true,
+        "ag_total": "36000000",
+        "ag_total_gt_bg_total": true,
+        "bg_population": "110000",
+        "bg_spots": "320",
+        "bg_total": "35200000",
+        "history_id": "g008"
+      },
+      {
+        "ag_population": "110000",
+        "ag_population_gt_bg_population": true,
+        "ag_spots": "500",
+        "ag_spots_gt_bg_spots": true,
+        "ag_total": "55000000",
+        "ag_total_gt_bg_total": true,
+        "bg_population": "100000",
+        "bg_spots": "400",
+        "bg_total": "40000000",
+        "history_id": "g009"
+      },
+      {
+        "ag_population": "111000",
+        "ag_population_gt_bg_population": true,
+        "ag_spots": "500",
+        "ag_spots_gt_bg_spots": true,
+        "ag_total": "55500000",
+        "ag_total_gt_bg_total": true,
+        "bg_population": "97000",
+        "bg_spots": "400",
+        "bg_total": "38800000",
+        "history_id": "g013"
+      },
+      {
+        "ag_population": "110000",
+        "ag_population_gt_bg_population": true,
+        "ag_spots": "370",
+        "ag_spots_gt_bg_spots": true,
+        "ag_total": "40700000",
+        "ag_total_gt_bg_total": true,
+        "bg_population": "90000",
+        "bg_spots": "250",
+        "bg_total": "22500000",
+        "history_id": "g014"
+      },
+      {
+        "ag_population": "117000",
+        "ag_population_gt_bg_population": true,
+        "ag_spots": "450",
+        "ag_spots_gt_bg_spots": false,
+        "ag_total": "52650000",
+        "ag_total_gt_bg_total": true,
+        "bg_population": "90000",
+        "bg_spots": "450",
+        "bg_total": "40500000",
+        "history_id": "g017"
+      }
+    ]
+  },
+  "population_seen_in_menu_count": 8,
+  "reuse_mode_counts": {
+    "exact_candidate": 3,
+    "existing_population_new_spots": 3,
+    "new_population_existing_spots": 5,
+    "new_population_new_spots": 7,
+    "recombined_existing_population_and_spots": 2
+  },
+  "spots_seen_in_menu_count": 10,
+  "stage_b_plan_sha256": "41d965d06ea63d71579ad719e245683937e8b0995204f46124a971480ea82085",
+  "total_inside_menu_range_count": 20,
+  "total_seen_in_menu_count": 4
+}

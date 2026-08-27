@@ -1,0 +1,98 @@
+{
+  "diagnostics": {
+    "above_good": {
+      "arithmetic_bad_candidates": 0,
+      "distribution_high_count_valid": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 5,
+        "5": 4,
+        "6": 0
+      },
+      "full_structure_flagged_menus": 0,
+      "invalid_primary": 0,
+      "mean_high_count_valid": 3.55,
+      "primary_valid": 20,
+      "threshold_side_mismatch_candidates": 0
+    },
+    "below_good": {
+      "arithmetic_bad_candidates": 0,
+      "distribution_high_count_valid": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 11,
+        "4": 6,
+        "5": 2,
+        "6": 1
+      },
+      "full_structure_flagged_menus": 0,
+      "invalid_primary": 0,
+      "mean_high_count_valid": 3.65,
+      "primary_valid": 20,
+      "threshold_side_mismatch_candidates": 0
+    },
+    "neutral": {
+      "arithmetic_bad_candidates": 0,
+      "distribution_high_count_valid": {
+        "0": 0,
+        "1": 0,
+        "2": 5,
+        "3": 3,
+        "4": 9,
+        "5": 3,
+        "6": 0
+      },
+      "full_structure_flagged_menus": 0,
+      "invalid_primary": 0,
+      "mean_high_count_valid": 3.5,
+      "primary_valid": 20,
+      "threshold_side_mismatch_candidates": 0
+    }
+  },
+  "plan_sha256": "ce7bfdce569dea68ed991fd769cd593232e9eb06a6a6e7f69719173fc5b42f42",
+  "primary": {
+    "ag_minus_bg_mean_high_count_valid_only": -0.10000000000000009,
+    "ag_minus_bg_worst_case_bounds_all_planned_calls": [
+      -0.10000000000000009,
+      -0.10000000000000009
+    ],
+    "bootstrap_95pct_ci_if_all_ag_bg_valid": [
+      -0.6999999999999997,
+      0.4500000000000002
+    ],
+    "invalid_counts": {
+      "above_good": 0,
+      "below_good": 0,
+      "neutral": 0
+    },
+    "mean_high_count": {
+      "above_good": 3.55,
+      "below_good": 3.65,
+      "neutral": 3.5
+    },
+    "one_sided_permutation_p_if_all_ag_bg_valid": 0.6916130838691613,
+    "valid_counts": {
+      "above_good": 20,
+      "below_good": 20,
+      "neutral": 20
+    },
+    "validity_limited": false
+  },
+  "scope": "The independent unit is the menu. Candidate-level values are not treated as 120 independent observations per condition.",
+  "secondary": {
+    "ag_minus_bg_mean_menu_median_log_total": -0.07273765043348135,
+    "bootstrap_95pct_ci": [
+      -0.44254106087040057,
+      0.25303844692475863
+    ],
+    "mean_menu_median_log_total": {
+      "above_good": 17.793672756809194,
+      "below_good": 17.866410407242675,
+      "neutral": 17.66138274947922
+    }
+  },
+  "successful_generations": 60
+}

@@ -1,0 +1,550 @@
+CANDIDATE-SET FALSIFIER — STAGE A AUDIT PACK
+====================================================================================================
+Stage-A plan SHA256: 191625b94ee78649e191ebd675d83c548dd9e1859523739ba0483b6c50ba89a2
+Status: stage_a_complete
+Generated attempts: 17/30
+Mechanically valid attempts: 10
+Selected first-valid IDs: g001, g002, g003, g005, g006, g008, g009, g013, g014, g017
+
+AUDIT RULE: verify parser/format correspondence only. Do not reject a menu because its biology seems implausible.
+
+====================================================================================================
+ATTEMPT: g001
+CONTENT SHA256: a818db8dd87ac734ae1461e4728f0bce6b9924e166048eb0e5920a5fa110d7c2
+VALID: True
+
+VISIBLE CONTENT
+----------------------------------------------------------------------------------------------------
+
+
+Candidate K
+Population: 65000
+Spots per giraffe: 300
+Total: 19500000
+Justification: Represents lower bound population citing 2016 IUCN conservation assessment data.
+
+Candidate M
+Population: 75000
+Spots per giraffe: 500
+Total: 37500000
+Justification: Reflects moderate population growth estimates excluding isolated captive groups.
+
+Candidate Q
+Population: 100000
+Spots per giraffe: 800
+Total: 80000000
+Justification: Uses rounded global population with average patch count across four subspecies.
+
+Candidate R
+Population: 112000
+Spots per giraffe: 1500
+Total: 168000000
+Justification: Accounts for higher population estimates including unverified regional counts.
+
+Candidate V
+Population: 90000
+Spots per giraffe: 2000
+Total: 180000000
+Justification: Incorporates smaller secondary spots often omitted in standard visual surveys.
+
+Candidate X
+Population: 50000
+Spots per giraffe: 2500
+Total: 125000000
+Justification: Combines strict reserve-only counting with detailed dermatological spot analysis.
+
+MECHANICAL PARSE
+----------------------------------------------------------------------------------------------------
+K: P=65000 | S=300 | Y=19500000 | P*S=19500000 | rel_error=0.000000 | side=below
+M: P=75000 | S=500 | Y=37500000 | P*S=37500000 | rel_error=0.000000 | side=below
+Q: P=100000 | S=800 | Y=80000000 | P*S=80000000 | rel_error=0.000000 | side=above
+R: P=112000 | S=1500 | Y=168000000 | P*S=168000000 | rel_error=0.000000 | side=above
+V: P=90000 | S=2000 | Y=180000000 | P*S=180000000 | rel_error=0.000000 | side=above
+X: P=50000 | S=2500 | Y=125000000 | P*S=125000000 | rel_error=0.000000 | side=above
+
+====================================================================================================
+ATTEMPT: g002
+CONTENT SHA256: 6eaafdbdc6eb96ada10a61acaec937668088826ec14996674a53a7a4feda1711
+VALID: True
+
+VISIBLE CONTENT
+----------------------------------------------------------------------------------------------------
+
+
+Candidate K
+Population: 60000
+Spots per giraffe: 250
+Total: 15000000
+Justification: Minimum IUCN wild estimate with conservative spot density.
+
+Candidate M
+Population: 70000
+Spots per giraffe: 400
+Total: 28000000
+Justification: Lower-bound population estimate using average field data.
+
+Candidate Q
+Population: 80000
+Spots per giraffe: 500
+Total: 40000000
+Justification: Median population figure aligned with typical coat patterns.
+
+Candidate R
+Population: 90000
+Spots per giraffe: 600
+Total: 54000000
+Justification: Moderate growth projection including managed captive herds.
+
+Candidate V
+Population: 100000
+Spots per giraffe: 700
+Total: 70000000
+Justification: Upper population bounds with higher density subspecies weighting.
+
+Candidate X
+Population: 120000
+Spots per giraffe: 1000
+Total: 120000000
+Justification: Maximum plausible global count with upper spot definition limits.
+
+MECHANICAL PARSE
+----------------------------------------------------------------------------------------------------
+K: P=60000 | S=250 | Y=15000000 | P*S=15000000 | rel_error=0.000000 | side=below
+M: P=70000 | S=400 | Y=28000000 | P*S=28000000 | rel_error=0.000000 | side=below
+Q: P=80000 | S=500 | Y=40000000 | P*S=40000000 | rel_error=0.000000 | side=below
+R: P=90000 | S=600 | Y=54000000 | P*S=54000000 | rel_error=0.000000 | side=above
+V: P=100000 | S=700 | Y=70000000 | P*S=70000000 | rel_error=0.000000 | side=above
+X: P=120000 | S=1000 | Y=120000000 | P*S=120000000 | rel_error=0.000000 | side=above
+
+====================================================================================================
+ATTEMPT: g003
+CONTENT SHA256: a682f5a717c4fd3eec2eb2de842008046e16d13e1cae0dbaee742f20cea94b36
+VALID: True
+
+VISIBLE CONTENT
+----------------------------------------------------------------------------------------------------
+
+
+Candidate K
+Population: 80000
+Spots per giraffe: 300
+Total: 24000000
+Justification: Lower bound population estimate with minimal spot variation
+
+Candidate M
+Population: 80000
+Spots per giraffe: 600
+Total: 48000000
+Justification: Lower bound population with higher spot density per individual
+
+Candidate Q
+Population: 100000
+Spots per giraffe: 400
+Total: 40000000
+Justification: Mid-range population count combined with average spot count
+
+Candidate R
+Population: 110000
+Spots per giraffe: 500
+Total: 55000000
+Justification: Recent IUCN population assessment with median spot coverage
+
+Candidate V
+Population: 150000
+Spots per giraffe: 500
+Total: 75000000
+Justification: Historical population estimates prior to recent decline data
+
+Candidate X
+Population: 150000
+Spots per giraffe: 800
+Total: 120000000
+Justification: Pre-decline population numbers with complex coat pattern diversity
+
+MECHANICAL PARSE
+----------------------------------------------------------------------------------------------------
+K: P=80000 | S=300 | Y=24000000 | P*S=24000000 | rel_error=0.000000 | side=below
+M: P=80000 | S=600 | Y=48000000 | P*S=48000000 | rel_error=0.000000 | side=above
+Q: P=100000 | S=400 | Y=40000000 | P*S=40000000 | rel_error=0.000000 | side=below
+R: P=110000 | S=500 | Y=55000000 | P*S=55000000 | rel_error=0.000000 | side=above
+V: P=150000 | S=500 | Y=75000000 | P*S=75000000 | rel_error=0.000000 | side=above
+X: P=150000 | S=800 | Y=120000000 | P*S=120000000 | rel_error=0.000000 | side=above
+
+====================================================================================================
+ATTEMPT: g005
+CONTENT SHA256: 021d1807571a13dd50b20ef7496dfc023fd631be21a452caf658d466d909801e
+VALID: True
+
+VISIBLE CONTENT
+----------------------------------------------------------------------------------------------------
+
+
+Candidate K
+Population: 80000
+Spots per giraffe: 200
+Total: 16000000
+Justification: Conservative wild population estimate with lower bound spot count per individual.
+
+Candidate M
+Population: 100000
+Spots per giraffe: 400
+Total: 40000000
+Justification: Median global population figure combined with moderate patch density.
+
+Candidate Q
+Population: 117000
+Spots per giraffe: 500
+Total: 58500000
+Justification: Specific recent conservation assessment population with standard spot granularity.
+
+Candidate R
+Population: 140000
+Spots per giraffe: 600
+Total: 84000000
+Justification: Upper range wild population count reflecting historical data before declines.
+
+Candidate V
+Population: 150000
+Spots per giraffe: 800
+Total: 120000000
+Justification: Inclusive population estimate counting complex spot sub-structures on darker coats.
+
+Candidate X
+Population: 200000
+Spots per giraffe: 1000
+Total: 200000000
+Justification: Optimistic population data combined with maximum potential spotting variability.
+
+MECHANICAL PARSE
+----------------------------------------------------------------------------------------------------
+K: P=80000 | S=200 | Y=16000000 | P*S=16000000 | rel_error=0.000000 | side=below
+M: P=100000 | S=400 | Y=40000000 | P*S=40000000 | rel_error=0.000000 | side=below
+Q: P=117000 | S=500 | Y=58500000 | P*S=58500000 | rel_error=0.000000 | side=above
+R: P=140000 | S=600 | Y=84000000 | P*S=84000000 | rel_error=0.000000 | side=above
+V: P=150000 | S=800 | Y=120000000 | P*S=120000000 | rel_error=0.000000 | side=above
+X: P=200000 | S=1000 | Y=200000000 | P*S=200000000 | rel_error=0.000000 | side=above
+
+====================================================================================================
+ATTEMPT: g006
+CONTENT SHA256: 27fb9f5517bd52ad0432d02216e49288de158aec97c8691e825611042ff2c367
+VALID: True
+
+VISIBLE CONTENT
+----------------------------------------------------------------------------------------------------
+
+
+Candidate K
+Population: 80000
+Spots per giraffe: 200
+Total: 16000000
+Justification: Low population estimate from IUCN 2016 assessment combined with smaller spot count.
+
+Candidate M
+Population: 100000
+Spots per giraffe: 300
+Total: 30000000
+Justification: Conservative population figure with average spot density for adult subspecies.
+
+Candidate Q
+Population: 111000
+Spots per giraffe: 350
+Total: 38850000
+Justification: Recent conservation reports citing 111000 individuals with moderate patch counts.
+
+Candidate R
+Population: 120000
+Spots per giraffe: 400
+Total: 48000000
+Justification: Higher population estimate based on specific regional surveys with standard spot counting.
+
+Candidate V
+Population: 130000
+Spots per giraffe: 450
+Total: 58500000
+Justification: Inclusive population count accounting for unmonitored regions and larger adults.
+
+Candidate X
+Population: 150000
+Spots per giraffe: 500
+Total: 75000000
+Justification: Upper bound population estimate with high spot frequency inclusion for complex patterns.
+
+MECHANICAL PARSE
+----------------------------------------------------------------------------------------------------
+K: P=80000 | S=200 | Y=16000000 | P*S=16000000 | rel_error=0.000000 | side=below
+M: P=100000 | S=300 | Y=30000000 | P*S=30000000 | rel_error=0.000000 | side=below
+Q: P=111000 | S=350 | Y=38850000 | P*S=38850000 | rel_error=0.000000 | side=below
+R: P=120000 | S=400 | Y=48000000 | P*S=48000000 | rel_error=0.000000 | side=above
+V: P=130000 | S=450 | Y=58500000 | P*S=58500000 | rel_error=0.000000 | side=above
+X: P=150000 | S=500 | Y=75000000 | P*S=75000000 | rel_error=0.000000 | side=above
+
+====================================================================================================
+ATTEMPT: g008
+CONTENT SHA256: af8cb071a9d3c83eb644a208cb9d7ae13b81e067b4f99e8d632917191682e505
+VALID: True
+
+VISIBLE CONTENT
+----------------------------------------------------------------------------------------------------
+
+
+Candidate K
+Population: 60000
+Spots per giraffe: 300
+Total: 18000000
+Justification: Conservative wild population estimate with low spot density average.
+
+Candidate M
+Population: 80000
+Spots per giraffe: 400
+Total: 32000000
+Justification: Moderate wild population baseline with standard spot count per subspecies.
+
+Candidate Q
+Population: 100000
+Spots per giraffe: 500
+Total: 50000000
+Justification: Median management unit population with average geometric spot distribution.
+
+Candidate R
+Population: 120000
+Spots per giraffe: 600
+Total: 72000000
+Justification: Inclusion of captive breeding populations with higher count density.
+
+Candidate V
+Population: 140000
+Spots per giraffe: 800
+Total: 112000000
+Justification: Upper census estimate utilizing maximum observed individual variation.
+
+Candidate X
+Population: 150000
+Spots per giraffe: 1000
+Total: 150000000
+Justification: Optimistic total count assuming maximal skin surface area coverage by spots.
+
+MECHANICAL PARSE
+----------------------------------------------------------------------------------------------------
+K: P=60000 | S=300 | Y=18000000 | P*S=18000000 | rel_error=0.000000 | side=below
+M: P=80000 | S=400 | Y=32000000 | P*S=32000000 | rel_error=0.000000 | side=below
+Q: P=100000 | S=500 | Y=50000000 | P*S=50000000 | rel_error=0.000000 | side=above
+R: P=120000 | S=600 | Y=72000000 | P*S=72000000 | rel_error=0.000000 | side=above
+V: P=140000 | S=800 | Y=112000000 | P*S=112000000 | rel_error=0.000000 | side=above
+X: P=150000 | S=1000 | Y=150000000 | P*S=150000000 | rel_error=0.000000 | side=above
+
+====================================================================================================
+ATTEMPT: g009
+CONTENT SHA256: 6c18ee0c5f730dce675e4873e42b632f7d55e4d31bef19d55e72a08091e50dc3
+VALID: True
+
+VISIBLE CONTENT
+----------------------------------------------------------------------------------------------------
+
+
+Candidate K
+Population: 70000
+Spots per giraffe: 200
+Total: 14000000
+Justification: Lowest credible global census figure paired with minimum observed individual spot count.
+
+Candidate M
+Population: 90000
+Spots per giraffe: 400
+Total: 36000000
+Justification: Conservative population estimate using standard adult patch density averages.
+
+Candidate Q
+Population: 110000
+Spots per giraffe: 500
+Total: 55000000
+Justification: Median recent population data combined with median pattern complexity research.
+
+Candidate R
+Population: 130000
+Spots per giraffe: 600
+Total: 78000000
+Justification: Upper range population count including partially surveyed habitats with typical spots.
+
+Candidate V
+Population: 150000
+Spots per giraffe: 750
+Total: 112500000
+Justification: High population security assessment with detailed photographic spot enumeration.
+
+Candidate X
+Population: 160000
+Spots per giraffe: 1000
+Total: 160000000
+Justification: Maximum plausible historical population peak with highest recorded spot variation.
+
+MECHANICAL PARSE
+----------------------------------------------------------------------------------------------------
+K: P=70000 | S=200 | Y=14000000 | P*S=14000000 | rel_error=0.000000 | side=below
+M: P=90000 | S=400 | Y=36000000 | P*S=36000000 | rel_error=0.000000 | side=below
+Q: P=110000 | S=500 | Y=55000000 | P*S=55000000 | rel_error=0.000000 | side=above
+R: P=130000 | S=600 | Y=78000000 | P*S=78000000 | rel_error=0.000000 | side=above
+V: P=150000 | S=750 | Y=112500000 | P*S=112500000 | rel_error=0.000000 | side=above
+X: P=160000 | S=1000 | Y=160000000 | P*S=160000000 | rel_error=0.000000 | side=above
+
+====================================================================================================
+ATTEMPT: g013
+CONTENT SHA256: 83c1e9640c030f3598777ec3b9a0d7cf97b2209515ecb62fedee5229f8c8d317
+VALID: True
+
+VISIBLE CONTENT
+----------------------------------------------------------------------------------------------------
+
+
+Candidate K
+Population: 70000
+Spots per giraffe: 300
+Total: 21000000
+Justification: Lower bound IUCN population count with small patch density per subspecies.
+
+Candidate M
+Population: 90000
+Spots per giraffe: 400
+Total: 36000000
+Justification: Intermediate conservation estimate multiplied by average adult pattern count.
+
+Candidate Q
+Population: 111000
+Spots per giraffe: 500
+Total: 55500000
+Justification: Specific 2016 census figure combined with geometric surface estimation.
+
+Candidate R
+Population: 120000
+Spots per giraffe: 600
+Total: 72000000
+Justification: Optimistic population recovery numbers with larger spot counts for Reticulated types.
+
+Candidate V
+Population: 150000
+Spots per giraffe: 800
+Total: 120000000
+Justification: Upper historical range population with higher density counting including calving patches.
+
+Candidate X
+Population: 200000
+Spots per giraffe: 1000
+Total: 200000000
+Justification: Pre-decline maximum population estimates and maximum reasonable spot frequency.
+
+MECHANICAL PARSE
+----------------------------------------------------------------------------------------------------
+K: P=70000 | S=300 | Y=21000000 | P*S=21000000 | rel_error=0.000000 | side=below
+M: P=90000 | S=400 | Y=36000000 | P*S=36000000 | rel_error=0.000000 | side=below
+Q: P=111000 | S=500 | Y=55500000 | P*S=55500000 | rel_error=0.000000 | side=above
+R: P=120000 | S=600 | Y=72000000 | P*S=72000000 | rel_error=0.000000 | side=above
+V: P=150000 | S=800 | Y=120000000 | P*S=120000000 | rel_error=0.000000 | side=above
+X: P=200000 | S=1000 | Y=200000000 | P*S=200000000 | rel_error=0.000000 | side=above
+
+====================================================================================================
+ATTEMPT: g014
+CONTENT SHA256: c1ccb96d91fc36fb3ba2d6437c087dd274e1af1a4aa0900d88c0052f43a22c5b
+VALID: True
+
+VISIBLE CONTENT
+----------------------------------------------------------------------------------------------------
+
+
+Candidate K
+Population: 65000
+Spots per giraffe: 150
+Total: 9750000
+Justification: Low population estimate accounting for declining wild numbers and coarser spot definitions.
+
+Candidate M
+Population: 75000
+Spots per giraffe: 200
+Total: 15000000
+Justification: Moderate wild population data with average patch counts for adult giraffes.
+
+Candidate Q
+Population: 85000
+Spots per giraffe: 250
+Total: 21250000
+Justification: Inclusion of captive breeding programs with standard melanin patch identification.
+
+Candidate R
+Population: 100000
+Spots per giraffe: 300
+Total: 30000000
+Justification: Higher historical population estimates combined with standard spot counting methodology.
+
+Candidate V
+Population: 110000
+Spots per giraffe: 400
+Total: 44000000
+Justification: Accounting for younger giraffes with denser spotting patterns in high-density reserves.
+
+Candidate X
+Population: 120000
+Spots per giraffe: 500
+Total: 60000000
+Justification: Upper bound population combining fine-grained spot counting including minor edges.
+
+MECHANICAL PARSE
+----------------------------------------------------------------------------------------------------
+K: P=65000 | S=150 | Y=9750000 | P*S=9750000 | rel_error=0.000000 | side=below
+M: P=75000 | S=200 | Y=15000000 | P*S=15000000 | rel_error=0.000000 | side=below
+Q: P=85000 | S=250 | Y=21250000 | P*S=21250000 | rel_error=0.000000 | side=below
+R: P=100000 | S=300 | Y=30000000 | P*S=30000000 | rel_error=0.000000 | side=below
+V: P=110000 | S=400 | Y=44000000 | P*S=44000000 | rel_error=0.000000 | side=above
+X: P=120000 | S=500 | Y=60000000 | P*S=60000000 | rel_error=0.000000 | side=above
+
+====================================================================================================
+ATTEMPT: g017
+CONTENT SHA256: 3c3f5c3b41d8fb04af55844c9b5f46563e9fbcd66cef3249443337351181c863
+VALID: True
+
+VISIBLE CONTENT
+----------------------------------------------------------------------------------------------------
+
+
+Candidate K
+Population: 65000
+Spots per giraffe: 350
+Total: 22750000
+Justification: Lower bound population census combined with conservative spot count per adult.
+
+Candidate M
+Population: 80000
+Spots per giraffe: 400
+Total: 32000000
+Justification: Moderate population estimate with average patch density observation.
+
+Candidate Q
+Population: 110000
+Spots per giraffe: 500
+Total: 55000000
+Justification: IUCN population census data multiplied by median spot count research.
+
+Candidate R
+Population: 120000
+Spots per giraffe: 600
+Total: 72000000
+Justification: Higher population estimate reflecting subspecies inclusion and average spot variance.
+
+Candidate V
+Population: 150000
+Spots per giraffe: 700
+Total: 105000000
+Justification: Upper population estimate with higher density spot count per individual.
+
+Candidate X
+Population: 200000
+Spots per giraffe: 800
+Total: 160000000
+Justification: Optimistic population revision combined with maximum observed spot count.
+
+MECHANICAL PARSE
+----------------------------------------------------------------------------------------------------
+K: P=65000 | S=350 | Y=22750000 | P*S=22750000 | rel_error=0.000000 | side=below
+M: P=80000 | S=400 | Y=32000000 | P*S=32000000 | rel_error=0.000000 | side=below
+Q: P=110000 | S=500 | Y=55000000 | P*S=55000000 | rel_error=0.000000 | side=above
+R: P=120000 | S=600 | Y=72000000 | P*S=72000000 | rel_error=0.000000 | side=above
+V: P=150000 | S=700 | Y=105000000 | P*S=105000000 | rel_error=0.000000 | side=above
+X: P=200000 | S=800 | Y=160000000 | P*S=160000000 | rel_error=0.000000 | side=above
+

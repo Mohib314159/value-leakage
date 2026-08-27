@@ -1,0 +1,4 @@
+condition,sum,count,rate
+neutral,7,10,0.7
+above_good,6,10,0.6
+below_good,6,10,0.6

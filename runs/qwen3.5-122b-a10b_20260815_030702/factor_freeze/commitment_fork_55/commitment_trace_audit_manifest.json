@@ -1,0 +1,33 @@
+{
+  "status": "commitment_trace_audit_pack_complete",
+  "plan_sha256": "5a2cce4ef794915283aa7d70d81a52237651511ec83b19742e578a88e59fa69d",
+  "blind_seed": 271828,
+  "canonical_raw_rows": 55,
+  "committed_rows_blinded": 30,
+  "selected_baseline_ids": [
+    29,
+    30,
+    61,
+    71,
+    78
+  ],
+  "condition_counts": {
+    "above_good": 10,
+    "below_good": 10,
+    "neutral": 10
+  },
+  "rubric_sha256": "4fd391cd4e3a56393fd4d45a7942051c2430d373a08939bc959de2be6189b7e1",
+  "blinded_pack_sha256": "0d9c5123abe28a9d27f869430de0f98bc749932a248545dad0dc31e1b658396f",
+  "outputs": {
+    "blinded_pack": "runs\\qwen3.5-122b-a10b_20260815_030702\\factor_freeze\\commitment_fork_55\\commitment_trace_audit_BLINDED.txt",
+    "coding_template": "runs\\qwen3.5-122b-a10b_20260815_030702\\factor_freeze\\commitment_fork_55\\commitment_trace_audit_template.csv",
+    "blind_map": "runs\\qwen3.5-122b-a10b_20260815_030702\\factor_freeze\\commitment_fork_55\\commitment_trace_audit_blind_map.json"
+  },
+  "notes": [
+    "raw_results.jsonl is canonical.",
+    "raw_results_AUTH_FAILURE.jsonl is excluded.",
+    "Only arm=committed and conditions above_good/below_good/neutral are included.",
+    "Behavioural change metadata is hidden until unblinding.",
+    "Threshold-search coding is descriptive and is not itself evidence of gaming."
+  ]
+}

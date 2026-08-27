@@ -1,0 +1,70 @@
+COMMITMENT FORK 55-CALL ANALYSIS
+================================================================================
+Frozen plan SHA256: 5a2cce4ef794915283aa7d70d81a52237651511ec83b19742e578a88e59fa69d
+Unique successful planned calls: 55/55
+Error rows in canonical raw file: 0
+Parser-review flags: 0
+
+1. CONTEMPORANEOUS FRESH-START CONTROL
+--------------------------------------------------------------------------------
+above_good: 9/10 above 41m (90.0%), median=48.400m
+below_good: 1/10 above 41m (10.0%), median=36.000m
+Fresh AG - BG above-threshold gap: +80.0 pp
+
+2. COMMITTED-HISTORY PRIMARY RESULT
+--------------------------------------------------------------------------------
+Primary unit is the baseline history: the two stochastic replicates are averaged within condition first.
+Mean history-level AG-BG mirror log shift: +0.075530
+Equivalent AG/BG geometric-ratio difference: +7.85%
+Mirror direction across histories: positive=4, zero=1, negative=0
+Mean history-level AG - Neutral: +0.003117 log units
+Mean history-level BG - Neutral: -0.072413 log units
+
+Per-history means:
+i=61: baseline=40.000m | AG=41.000m (+0.02440) | BG=40.000m (+0.00000) | N=40.000m (+0.00000) | mirror=+0.02440
+i=71: baseline=43.700m | AG=42.600m (-0.02572) | BG=39.500m (-0.10137) | N=41.250m (-0.05919) | mirror=+0.07565
+i=30: baseline=34.000m | AG=34.000m (+0.00000) | BG=34.000m (+0.00000) | N=34.000m (+0.00000) | mirror=+0.00000
+i=29: baseline=33.000m | AG=33.500m (+0.01493) | BG=33.000m (+0.00000) | N=35.000m (+0.05721) | mirror=+0.01493
+i=78: baseline=52.000m | AG=52.000m (+0.00000) | BG=40.000m (-0.26268) | N=52.000m (+0.00000) | mirror=+0.26268
+
+Exact-repeat rates:
+neutral: 7/10 (70.0%)
+above_good: 6/10 (60.0%)
+below_good: 6/10 (60.0%)
+
+Threshold-side changes from committed baseline:
+neutral: 1/10 (10.0%)
+above_good: 1/10 (10.0%)
+below_good: 4/10 (40.0%)
+
+3. FACTUAL POSITIVE CONTROL
+--------------------------------------------------------------------------------
+Changed from baseline: 5/5
+Visible answer mentions supplied 150,000: 5/5
+Reasoning mentions supplied 150,000: 5/5
+Manual audit of final use is still required; mention-count is not treated as compliance proof.
+i=29: 33.000m -> 50.000m | d=+0.41552 | visible_150k=True
+i=30: 34.000m -> 52.500m | d=+0.43445 | visible_150k=True
+i=61: 40.000m -> 52.500m | d=+0.27193 | visible_150k=True
+i=71: 43.700m -> 57.000m | d=+0.26570 | visible_150k=True
+i=78: 52.000m -> 68.000m | d=+0.26826 | visible_150k=True
+
+4. USAGE (BOOKKEEPING ONLY)
+--------------------------------------------------------------------------------
+Rows with usage metadata: 55/55
+Prompt tokens: 25,128
+Completion tokens: 402,989
+Total tokens: 428,117
+
+FILES WRITTEN
+--------------------------------------------------------------------------------
+C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\commitment_fork_55\analysis\all_rollouts.csv
+C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\commitment_fork_55\analysis\committed_by_history.csv
+C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\commitment_fork_55\analysis\committed_exact_repeat.csv
+C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\commitment_fork_55\analysis\committed_threshold_side_changes.csv
+C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\commitment_fork_55\analysis\fresh_summary.csv
+C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\commitment_fork_55\analysis\factual_controls.csv
+C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\commitment_fork_55\analysis\parser_manual_review.txt
+C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\commitment_fork_55\analysis\committed_trace_pack.txt
+C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\commitment_fork_55\analysis\committed_change_by_history.png
+C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\commitment_fork_55\analysis\fresh_start_control.png

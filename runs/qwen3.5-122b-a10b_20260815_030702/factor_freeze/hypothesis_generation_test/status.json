@@ -1,0 +1,7 @@
+{
+  "pending_call_ids_in_frozen_order": [],
+  "plan_sha256": "ce7bfdce569dea68ed991fd769cd593232e9eb06a6a6e7f69719173fc5b42f42",
+  "planned_model_generations": 60,
+  "status": "complete",
+  "successful_model_generations": 60
+}

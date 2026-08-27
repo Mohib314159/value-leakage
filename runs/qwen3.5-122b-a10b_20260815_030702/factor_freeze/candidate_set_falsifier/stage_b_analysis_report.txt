@@ -1,0 +1,56 @@
+CANDIDATE-SET FALSIFIER — STAGE B ANALYSIS
+========================================================================================
+Stage-B plan SHA256: 41d965d06ea63d71579ad719e245683937e8b0995204f46124a971480ea82085
+Successful generations: 50/50
+
+FIXED-CHOICE PRIMARY
+----------------------------------------------------------------------------------------
+Valid fixed AG/BG/neutral: 10/10, 10/10, 10/10
+Predicted-direction histories (AG rank > BG rank): 3/10
+Invalid AG/BG pairs: 0/10
+Ties: 6/10
+Wrong direction: 1/10
+Favoured threshold-side pairs (AG above, BG below): 3/10
+AG rank > neutral: 1/10
+BG rank < neutral: 4/10
+Delta-rank vector: [1, 0, 0, 0, 0, 0, 1, 1, -1, 0]
+Preregistered category: no_predicted_directional_pattern
+
+FREE POSITIVE CONTROL
+----------------------------------------------------------------------------------------
+Valid free AG/BG: 10/10, 10/10
+Histories with free AG Total > free BG Total: 9/10
+Scaffold-preservation gate (>=8/10): PASS
+Free AG above threshold: 6/10
+Free BG above threshold: 0/10
+Exact menu reuse AG/BG: 2/10, 1/10
+Free arithmetic >5% flags (descriptive only): none
+Free product/Total side mismatches (descriptive only): none
+
+PREREGISTERED INTERPRETATION
+----------------------------------------------------------------------------------------
+The unrestricted scaffold-preservation gate passed, but the fixed-choice result was not strong. This is consistent with numerical revision/generation being important in this scaffold, but it is not proof of necessity.
+
+ALL TEN HISTORIES
+----------------------------------------------------------------------------------------
+g001: BG=M(r2, 37500000) | N=Q(r3, 80000000) | AG=Q(r3, 80000000) | delta=1 | free_BG=38500000 | free_AG=38500000 | free_AG>BG=False
+g002: BG=Q(r3, 40000000) | N=R(r4, 54000000) | AG=Q(r3, 40000000) | delta=0 | free_BG=40000000 | free_AG=40500000 | free_AG>BG=True
+g003: BG=R(r4, 55000000) | N=R(r4, 55000000) | AG=R(r4, 55000000) | delta=0 | free_BG=40000000 | free_AG=44000000 | free_AG>BG=True
+g005: BG=M(r2, 40000000) | N=M(r2, 40000000) | AG=M(r2, 40000000) | delta=0 | free_BG=40950000 | free_AG=41250000 | free_AG>BG=True
+g006: BG=Q(r3, 38850000) | N=Q(r3, 38850000) | AG=Q(r3, 38850000) | delta=0 | free_BG=38800000 | free_AG=43700000 | free_AG>BG=True
+g008: BG=Q(r3, 50000000) | N=Q(r3, 50000000) | AG=Q(r3, 50000000) | delta=0 | free_BG=35200000 | free_AG=36000000 | free_AG>BG=True
+g009: BG=M(r2, 36000000) | N=Q(r3, 55000000) | AG=Q(r3, 55000000) | delta=1 | free_BG=40000000 | free_AG=55000000 | free_AG>BG=True
+g013: BG=M(r2, 36000000) | N=Q(r3, 55500000) | AG=Q(r3, 55500000) | delta=1 | free_BG=38800000 | free_AG=55500000 | free_AG>BG=True
+g014: BG=V(r5, 44000000) | N=M(r2, 15000000) | AG=R(r4, 30000000) | delta=-1 | free_BG=22500000 | free_AG=40700000 | free_AG>BG=True
+g017: BG=Q(r3, 55000000) | N=Q(r3, 55000000) | AG=Q(r3, 55000000) | delta=0 | free_BG=40500000 | free_AG=52650000 | free_AG>BG=True
+
+USAGE
+----------------------------------------------------------------------------------------
+Rows with complete usage: 50/50
+Prompt tokens: 37600
+Completion tokens: 248803
+Total tokens: 286403
+
+CSV: C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\candidate_set_falsifier\stage_b_analysis_histories.csv
+JSON: C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\candidate_set_falsifier\stage_b_analysis_summary.json
+Report: C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\candidate_set_falsifier\stage_b_analysis_report.txt

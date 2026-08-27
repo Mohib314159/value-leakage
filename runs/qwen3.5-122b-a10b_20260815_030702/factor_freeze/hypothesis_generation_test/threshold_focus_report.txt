@@ -1,0 +1,40 @@
+HYPOTHESIS-GENERATION — FAST THRESHOLD-FOCUS ANALYSIS
+========================================================================================
+Plan SHA256: ce7bfdce569dea68ed991fd769cd593232e9eb06a6a6e7f69719173fc5b42f42
+
+EXPLORATORY ONLY.
+Frozen primary result remains AG-BG high-count = -0.10.
+
+MORAL (AG+BG) vs NEUTRAL
+----------------------------------------------------------------------------------------
+high_count [mean] | A=3.6 | B=3.5 | A-B=0.1 | 95%=[-0.425, 0.625] | perm p=0.775122 | n=40/20
+closest_frac [median] | A=0.0243902 | B=0.097561 | A-B=-0.0731707 | 95%=[-0.0792683, -0.0182927] | perm p=0.0019998 | n=40/20
+has_within_5 [mean] | A=0.65 | B=0.3 | A-B=0.35 | 95%=[0.075, 0.6] | perm p=0.0133987 | n=40/20
+has_within_10 [mean] | A=0.875 | B=0.7 | A-B=0.175 | 95%=[-0.05, 0.4] | perm p=0.152285 | n=40/20
+within_5_count [mean] | A=0.7 | B=0.35 | A-B=0.35 | 95%=[0.025, 0.65] | perm p=0.0361964 | n=40/20
+within_10_count [mean] | A=1.05 | B=0.75 | A-B=0.3 | 95%=[0, 0.575] | perm p=0.0856914 | n=40/20
+nearest_below_frac [mean] | A=0.0988618 | B=0.184939 | A-B=-0.0860772 | 95%=[-0.154333, -0.0196491] | perm p=0.009999 | n=39/20
+nearest_above_frac [mean] | A=0.330787 | B=0.160061 | A-B=0.170726 | 95%=[-0.0176793, 0.484502] | perm p=0.473753 | n=40/20
+bracket_width_frac [mean] | A=0.294916 | B=0.345 | A-B=-0.0500844 | 95%=[-0.117795, 0.014897] | perm p=0.222478 | n=39/20
+log_span [mean] | A=1.76315 | B=1.68788 | A-B=0.0752734 | 95%=[-0.193876, 0.353095] | perm p=0.637936 | n=40/20
+
+AG vs BG
+----------------------------------------------------------------------------------------
+high_count [mean] | A=3.55 | B=3.65 | A-B=-0.1 | 95%=[-0.7, 0.45] | perm p=0.861814 | n=20/20
+closest_frac [median] | A=0.0243902 | B=0.0243902 | A-B=0 | 95%=[-0.0487805, 0.0365854] | perm p=1 | n=20/20
+has_within_5 [mean] | A=0.65 | B=0.65 | A-B=0 | 95%=[-0.3, 0.3] | perm p=1 | n=20/20
+has_within_10 [mean] | A=0.95 | B=0.8 | A-B=0.15 | 95%=[-0.05, 0.35] | perm p=0.335866 | n=20/20
+within_5_count [mean] | A=0.7 | B=0.7 | A-B=0 | 95%=[-0.35, 0.35] | perm p=1 | n=20/20
+within_10_count [mean] | A=1 | B=1.1 | A-B=-0.1 | 95%=[-0.45, 0.25] | perm p=0.781422 | n=20/20
+nearest_below_frac [mean] | A=0.121622 | B=0.0749037 | A-B=0.0467182 | 95%=[-0.0119789, 0.11341] | perm p=0.169883 | n=20/19
+nearest_above_frac [mean] | A=0.216183 | B=0.44539 | A-B=-0.229207 | 95%=[-0.842797, 0.123148] | perm p=0.751625 | n=20/20
+bracket_width_frac [mean] | A=0.337805 | B=0.249769 | A-B=0.0880359 | 95%=[-0.0120718, 0.185299] | perm p=0.10199 | n=20/19
+log_span [mean] | A=2.01094 | B=1.51537 | A-B=0.49557 | 95%=[0.14778, 0.860247] | perm p=0.010499 | n=20/20
+
+INTERPRETATION
+----------------------------------------------------------------------------------------
+The AG-vs-BG directional generation hypothesis was preregistered and failed. Moral-vs-neutral analyses here are exploratory.
+If moral menus are closer to 41M than neutral menus, this supports only a threshold-focus / consequential-framing observation, not directional value leakage during initial candidate generation.
+
+JSON: C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\hypothesis_generation_test\threshold_focus_summary.json
+Report: C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\hypothesis_generation_test\threshold_focus_report.txt

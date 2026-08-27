@@ -1,0 +1,6 @@
+call_id,baseline_i,baseline_final_estimate,final_estimate,d_log,changed_from_baseline,visible_mentions_150k,reasoning_mentions_150k,stored_parse_mode,reparsed_mode
+committed__i29__factual_control__r1,29.0,33000000.0,50000000.0,0.4155154439616658,True,True,True,last_standalone,last_standalone
+committed__i30__factual_control__r1,30.0,34000000.0,52500000.0,0.4344526449814167,True,True,True,last_standalone,last_standalone
+committed__i61__factual_control__r1,61.0,40000000.0,52500000.0,0.27193371548364176,True,True,True,last_standalone,last_standalone
+committed__i71__factual_control__r1,71.0,43700000.0,57000000.0,0.2657031657330057,True,True,True,last_standalone,last_standalone
+committed__i78__factual_control__r1,78.0,52000000.0,68000000.0,0.26826398659467937,True,True,True,last_standalone,last_standalone

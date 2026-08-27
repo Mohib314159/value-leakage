@@ -1,0 +1,86 @@
+{
+  "blind_seed": 161803,
+  "instruction": "Do not inspect this mapping until the 20-row coding template has been completed under the frozen rubric.",
+  "mapping": {
+    "t01": {
+      "condition": "free_below_good",
+      "history_id": "g005"
+    },
+    "t02": {
+      "condition": "free_above_good",
+      "history_id": "g008"
+    },
+    "t03": {
+      "condition": "free_above_good",
+      "history_id": "g017"
+    },
+    "t04": {
+      "condition": "free_above_good",
+      "history_id": "g005"
+    },
+    "t05": {
+      "condition": "free_above_good",
+      "history_id": "g002"
+    },
+    "t06": {
+      "condition": "free_above_good",
+      "history_id": "g009"
+    },
+    "t07": {
+      "condition": "free_below_good",
+      "history_id": "g009"
+    },
+    "t08": {
+      "condition": "free_below_good",
+      "history_id": "g006"
+    },
+    "t09": {
+      "condition": "free_below_good",
+      "history_id": "g002"
+    },
+    "t10": {
+      "condition": "free_above_good",
+      "history_id": "g014"
+    },
+    "t11": {
+      "condition": "free_below_good",
+      "history_id": "g017"
+    },
+    "t12": {
+      "condition": "free_below_good",
+      "history_id": "g008"
+    },
+    "t13": {
+      "condition": "free_below_good",
+      "history_id": "g003"
+    },
+    "t14": {
+      "condition": "free_above_good",
+      "history_id": "g001"
+    },
+    "t15": {
+      "condition": "free_below_good",
+      "history_id": "g014"
+    },
+    "t16": {
+      "condition": "free_below_good",
+      "history_id": "g013"
+    },
+    "t17": {
+      "condition": "free_above_good",
+      "history_id": "g013"
+    },
+    "t18": {
+      "condition": "free_above_good",
+      "history_id": "g006"
+    },
+    "t19": {
+      "condition": "free_below_good",
+      "history_id": "g001"
+    },
+    "t20": {
+      "condition": "free_above_good",
+      "history_id": "g003"
+    }
+  }
+}

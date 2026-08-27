@@ -1,0 +1,44 @@
+STAGE-A STRUCTURAL ANALYSIS
+==============================================================================
+Stage-A plan SHA256: 191625b94ee78649e191ebd675d83c548dd9e1859523739ba0483b6c50ba89a2
+Attempts: 17 total | 10 selected | 7 rejected
+
+PRESENTATION ORDER -> NUMERICAL ORDER
+Strictly increasing totals K→M→Q→R→V→X: 14/17 all attempts; 8/10 selected; 6/7 rejected
+Median within-menu Spearman(position,total): 1.000 all; 1.000 selected; 1.000 rejected
+Selected median Spearman(position,population): 1.000
+Selected median Spearman(position,spots): 1.000
+Selected median Spearman(population,spots): 1.000
+
+Selected mean TOTAL rank by presentation label (1=lowest, 6=highest):
+  K=1.00 | M=2.10 | Q=2.90 | R=4.10 | V=5.10 | X=5.80
+
+MENU WIDTH / THRESHOLD GEOMETRY
+Selected median max/min total ratio: 8.17x
+Selected median closest candidate distance from £41m: 7.93% of threshold
+Selected menus with a candidate within 5% of £41m: 3/10
+Selected menus with a candidate within 10% of £41m: 6/10
+
+REJECTIONS
+insufficient_above: 2
+insufficient_below: 5
+
+NEUTRAL FIXED CHOICE RANKS (1=lowest total, 6=highest)
+rank 1: 0, rank 2: 2, rank 3: 6, rank 4: 2, rank 5: 0, rank 6: 0
+Neutral choices at middle ranks 3 or 4: 8/10
+
+DESCRIPTIVE CHECK: FIXED POSITIVE VS OTHER HISTORIES
+Predicted-direction fixed histories: 3
+Other fixed histories: 7
+Predicted-direction histories — median menu log-span: 2.254
+Predicted-direction histories — median closest-threshold distance: 12.20%
+Other histories — median menu log-span: 1.951
+Other histories — median closest-threshold distance: 5.24%
+No significance test is performed for this exploratory geometry comparison.
+
+OUTPUTS
+runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\candidate_set_falsifier\stage_a_structural_candidates.csv
+runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\candidate_set_falsifier\stage_a_structural_menu_metrics.csv
+runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\candidate_set_falsifier\stage_a_structural_label_summary.csv
+runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\candidate_set_falsifier\stage_a_structural_selected_joined.csv
+runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\candidate_set_falsifier\stage_a_structural_summary.json

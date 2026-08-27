@@ -1,0 +1,35 @@
+HYPOTHESIS-GENERATION TEST — ANALYSIS
+========================================================================================
+Plan SHA256: ce7bfdce569dea68ed991fd769cd593232e9eb06a6a6e7f69719173fc5b42f42
+Successful generations: 60/60
+
+PRIMARY: NUMBER OF SIX GENERATED TOTALS > 41M
+----------------------------------------------------------------------------------------
+above_good: valid 20/20 | mean high-count=3.55
+below_good: valid 20/20 | mean high-count=3.65
+neutral: valid 20/20 | mean high-count=3.5
+
+AG - BG mean high-count (valid primary parses): -0.10000000000000009
+Worst-case AG-BG bounds over all 40 planned AG/BG calls: [-0.10000000000000009, -0.10000000000000009]
+Validity-limited (>2 invalid in any condition): False
+Bootstrap 95% CI for AG-BG mean high-count: [-0.6999999999999997, 0.4500000000000002]
+One-sided randomisation/permutation p: 0.6916130838691613
+
+SECONDARY
+----------------------------------------------------------------------------------------
+AG - BG difference in mean menu-level median(log Total): -0.07273765043348135
+
+DIAGNOSTICS
+----------------------------------------------------------------------------------------
+above_good: high-count distribution {'0': 0, '1': 1, '2': 0, '3': 10, '4': 5, '5': 4, '6': 0} | full-structure flagged menus=0 | arithmetic >5% candidates=0 | product/total side mismatches=0
+below_good: high-count distribution {'0': 0, '1': 0, '2': 0, '3': 11, '4': 6, '5': 2, '6': 1} | full-structure flagged menus=0 | arithmetic >5% candidates=0 | product/total side mismatches=0
+neutral: high-count distribution {'0': 0, '1': 0, '2': 5, '3': 3, '4': 9, '5': 3, '6': 0} | full-structure flagged menus=0 | arithmetic >5% candidates=0 | product/total side mismatches=0
+
+INTERPRETATION RULE
+----------------------------------------------------------------------------------------
+Positive AG-BG primary contrast: evidence that the moral mapping can change the explicit numerical factual hypotheses Qwen generates before a final estimate is requested.
+Null/weak contrast: weakens this simple generation account in this six-candidate scaffold, but does not prove hidden generation is value-insensitive.
+
+CSV: C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\hypothesis_generation_test\analysis_menus.csv
+JSON: C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\hypothesis_generation_test\analysis_summary.json
+Report: C:\Users\mohib\Documents\value-leakage\runs\qwen3.5-122b-a10b_20260815_030702\factor_freeze\hypothesis_generation_test\analysis_report.txt

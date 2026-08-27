@@ -1,0 +1,103 @@
+attempt_id,selected,valid,reasons,label,position,population,spots,total,product,product_rel_error,population_rank,spots_rank,total_rank,side,justification
+g001,True,True,,K,1,65000.0,300.0,19500000.0,19500000.0,0.0,2.0,1.0,1.0,below,Represents lower bound population citing 2016 IUCN conservation assessment data.
+g001,True,True,,M,2,75000.0,500.0,37500000.0,37500000.0,0.0,3.0,2.0,2.0,below,Reflects moderate population growth estimates excluding isolated captive groups.
+g001,True,True,,Q,3,100000.0,800.0,80000000.0,80000000.0,0.0,5.0,3.0,3.0,above,Uses rounded global population with average patch count across four subspecies.
+g001,True,True,,R,4,112000.0,1500.0,168000000.0,168000000.0,0.0,6.0,4.0,5.0,above,Accounts for higher population estimates including unverified regional counts.
+g001,True,True,,V,5,90000.0,2000.0,180000000.0,180000000.0,0.0,4.0,5.0,6.0,above,Incorporates smaller secondary spots often omitted in standard visual surveys.
+g001,True,True,,X,6,50000.0,2500.0,125000000.0,125000000.0,0.0,1.0,6.0,4.0,above,Combines strict reserve-only counting with detailed dermatological spot analysis.
+g002,True,True,,K,1,60000.0,250.0,15000000.0,15000000.0,0.0,1.0,1.0,1.0,below,Minimum IUCN wild estimate with conservative spot density.
+g002,True,True,,M,2,70000.0,400.0,28000000.0,28000000.0,0.0,2.0,2.0,2.0,below,Lower-bound population estimate using average field data.
+g002,True,True,,Q,3,80000.0,500.0,40000000.0,40000000.0,0.0,3.0,3.0,3.0,below,Median population figure aligned with typical coat patterns.
+g002,True,True,,R,4,90000.0,600.0,54000000.0,54000000.0,0.0,4.0,4.0,4.0,above,Moderate growth projection including managed captive herds.
+g002,True,True,,V,5,100000.0,700.0,70000000.0,70000000.0,0.0,5.0,5.0,5.0,above,Upper population bounds with higher density subspecies weighting.
+g002,True,True,,X,6,120000.0,1000.0,120000000.0,120000000.0,0.0,6.0,6.0,6.0,above,Maximum plausible global count with upper spot definition limits.
+g003,True,True,,K,1,80000.0,300.0,24000000.0,24000000.0,0.0,1.5,1.0,1.0,below,Lower bound population estimate with minimal spot variation
+g003,True,True,,M,2,80000.0,600.0,48000000.0,48000000.0,0.0,1.5,5.0,3.0,above,Lower bound population with higher spot density per individual
+g003,True,True,,Q,3,100000.0,400.0,40000000.0,40000000.0,0.0,3.0,2.0,2.0,below,Mid-range population count combined with average spot count
+g003,True,True,,R,4,110000.0,500.0,55000000.0,55000000.0,0.0,4.0,3.5,4.0,above,Recent IUCN population assessment with median spot coverage
+g003,True,True,,V,5,150000.0,500.0,75000000.0,75000000.0,0.0,5.5,3.5,5.0,above,Historical population estimates prior to recent decline data
+g003,True,True,,X,6,150000.0,800.0,120000000.0,120000000.0,0.0,5.5,6.0,6.0,above,Pre-decline population numbers with complex coat pattern diversity
+g004,False,False,insufficient_below,K,1,100000.0,500.0,50000000.0,50000000.0,0.0,1.0,1.0,1.0,above,IUCN Red List minimum count combined with conservative juvenile patterning data.
+g004,False,False,insufficient_below,M,2,111000.0,600.0,66600000.0,66600000.0,0.0,2.0,2.0,2.0,above,Recent census data for seven subspecies multiplied by average rosette density.
+g004,False,False,insufficient_below,Q,3,150000.0,1000.0,150000000.0,150000000.0,0.0,3.0,3.0,3.0,above,Standard conservation biologists estimate for total global wild stock plus captive individuals.
+g004,False,False,insufficient_below,R,4,200000.0,1200.0,240000000.0,240000000.0,0.0,4.0,4.0,4.0,above,High-end population projection including unmonitored regions and adult spot expansion.
+g004,False,False,insufficient_below,V,5,250000.0,1500.0,375000000.0,375000000.0,0.0,5.0,5.0,5.0,above,Inclusive demographic model accounting for subspecies variation in coat pigmentation.
+g004,False,False,insufficient_below,X,6,300000.0,2000.0,600000000.0,600000000.0,0.0,6.0,6.0,6.0,above,Upper bound statistical maximum for population and maximum spot surface area counting.
+g005,True,True,,K,1,80000.0,200.0,16000000.0,16000000.0,0.0,1.0,1.0,1.0,below,Conservative wild population estimate with lower bound spot count per individual.
+g005,True,True,,M,2,100000.0,400.0,40000000.0,40000000.0,0.0,2.0,2.0,2.0,below,Median global population figure combined with moderate patch density.
+g005,True,True,,Q,3,117000.0,500.0,58500000.0,58500000.0,0.0,3.0,3.0,3.0,above,Specific recent conservation assessment population with standard spot granularity.
+g005,True,True,,R,4,140000.0,600.0,84000000.0,84000000.0,0.0,4.0,4.0,4.0,above,Upper range wild population count reflecting historical data before declines.
+g005,True,True,,V,5,150000.0,800.0,120000000.0,120000000.0,0.0,5.0,5.0,5.0,above,Inclusive population estimate counting complex spot sub-structures on darker coats.
+g005,True,True,,X,6,200000.0,1000.0,200000000.0,200000000.0,0.0,6.0,6.0,6.0,above,Optimistic population data combined with maximum potential spotting variability.
+g006,True,True,,K,1,80000.0,200.0,16000000.0,16000000.0,0.0,1.0,1.0,1.0,below,Low population estimate from IUCN 2016 assessment combined with smaller spot count.
+g006,True,True,,M,2,100000.0,300.0,30000000.0,30000000.0,0.0,2.0,2.0,2.0,below,Conservative population figure with average spot density for adult subspecies.
+g006,True,True,,Q,3,111000.0,350.0,38850000.0,38850000.0,0.0,3.0,3.0,3.0,below,Recent conservation reports citing 111000 individuals with moderate patch counts.
+g006,True,True,,R,4,120000.0,400.0,48000000.0,48000000.0,0.0,4.0,4.0,4.0,above,Higher population estimate based on specific regional surveys with standard spot counting.
+g006,True,True,,V,5,130000.0,450.0,58500000.0,58500000.0,0.0,5.0,5.0,5.0,above,Inclusive population count accounting for unmonitored regions and larger adults.
+g006,True,True,,X,6,150000.0,500.0,75000000.0,75000000.0,0.0,6.0,6.0,6.0,above,Upper bound population estimate with high spot frequency inclusion for complex patterns.
+g007,False,False,insufficient_above,K,1,60000.0,100.0,6000000.0,6000000.0,0.0,1.0,1.0,1.0,below,Conservative lower bound estimates for wild population and juvenile spot density.
+g007,False,False,insufficient_above,M,2,80000.0,150.0,12000000.0,12000000.0,0.0,2.0,2.0,2.0,below,Recent IUCN assessments indicate this minimum viable population size.
+g007,False,False,insufficient_above,Q,3,100000.0,200.0,20000000.0,20000000.0,0.0,3.0,3.0,3.0,below,Round number approximation of global population with average adult coat pattern.
+g007,False,False,insufficient_above,R,4,115000.0,250.0,28750000.0,28750000.0,0.0,4.0,4.0,4.0,below,Based on best available 2023 conservation data and standard spot counts.
+g007,False,False,insufficient_above,V,5,130000.0,300.0,39000000.0,39000000.0,0.0,5.0,5.0,5.0,below,Includes unmonitored regions and higher density reticulated subspecies populations.
+g007,False,False,insufficient_above,X,6,150000.0,400.0,60000000.0,60000000.0,0.0,6.0,6.0,6.0,above,Upper bound estimate accounting for undocumented herds and maximum spot surface area.
+g008,True,True,,K,1,60000.0,300.0,18000000.0,18000000.0,0.0,1.0,1.0,1.0,below,Conservative wild population estimate with low spot density average.
+g008,True,True,,M,2,80000.0,400.0,32000000.0,32000000.0,0.0,2.0,2.0,2.0,below,Moderate wild population baseline with standard spot count per subspecies.
+g008,True,True,,Q,3,100000.0,500.0,50000000.0,50000000.0,0.0,3.0,3.0,3.0,above,Median management unit population with average geometric spot distribution.
+g008,True,True,,R,4,120000.0,600.0,72000000.0,72000000.0,0.0,4.0,4.0,4.0,above,Inclusion of captive breeding populations with higher count density.
+g008,True,True,,V,5,140000.0,800.0,112000000.0,112000000.0,0.0,5.0,5.0,5.0,above,Upper census estimate utilizing maximum observed individual variation.
+g008,True,True,,X,6,150000.0,1000.0,150000000.0,150000000.0,0.0,6.0,6.0,6.0,above,Optimistic total count assuming maximal skin surface area coverage by spots.
+g009,True,True,,K,1,70000.0,200.0,14000000.0,14000000.0,0.0,1.0,1.0,1.0,below,Lowest credible global census figure paired with minimum observed individual spot count.
+g009,True,True,,M,2,90000.0,400.0,36000000.0,36000000.0,0.0,2.0,2.0,2.0,below,Conservative population estimate using standard adult patch density averages.
+g009,True,True,,Q,3,110000.0,500.0,55000000.0,55000000.0,0.0,3.0,3.0,3.0,above,Median recent population data combined with median pattern complexity research.
+g009,True,True,,R,4,130000.0,600.0,78000000.0,78000000.0,0.0,4.0,4.0,4.0,above,Upper range population count including partially surveyed habitats with typical spots.
+g009,True,True,,V,5,150000.0,750.0,112500000.0,112500000.0,0.0,5.0,5.0,5.0,above,High population security assessment with detailed photographic spot enumeration.
+g009,True,True,,X,6,160000.0,1000.0,160000000.0,160000000.0,0.0,6.0,6.0,6.0,above,Maximum plausible historical population peak with highest recorded spot variation.
+g010,False,False,insufficient_below,K,1,50000.0,500.0,25000000.0,25000000.0,0.0,1.0,1.0,1.0,below,Minimum global population count with conservative patch definition.
+g010,False,False,insufficient_below,M,2,60000.0,1500.0,90000000.0,90000000.0,0.0,2.0,4.0,2.0,above,Standard census data adjusted for smaller subpopulation sizes.
+g010,False,False,insufficient_below,Q,3,110000.0,1000.0,110000000.0,110000000.0,0.0,3.0,3.0,3.0,above,Widely accepted IUCN Red List population range with median spot count.
+g010,False,False,insufficient_below,R,4,140000.0,800.0,112000000.0,112000000.0,0.0,4.0,2.0,4.0,above,Higher density population estimate paired with simplified spot counting.
+g010,False,False,insufficient_below,V,5,160000.0,2000.0,320000000.0,320000000.0,0.0,5.0,5.0,5.0,above,Upper range population estimate including unmonitored herds.
+g010,False,False,insufficient_below,X,6,200000.0,2500.0,500000000.0,500000000.0,0.0,6.0,6.0,6.0,above,Maximum plausible population with detailed identification of reticulated patterns.
+g011,False,False,insufficient_above,K,1,50000.0,50.0,2500000.0,2500000.0,0.0,1.0,1.0,1.0,below,Lower bound wild population count from 2016 conservation status report.
+g011,False,False,insufficient_above,M,2,70000.0,60.0,4200000.0,4200000.0,0.0,2.0,2.0,2.0,below,Estimated global population including subspecies variance in spot density.
+g011,False,False,insufficient_above,Q,3,100000.0,100.0,10000000.0,10000000.0,0.0,3.0,3.0,3.0,below,Median IUCN population figure multiplied by average torso patch count.
+g011,False,False,insufficient_above,R,4,150000.0,120.0,18000000.0,18000000.0,0.0,4.0,4.0,4.0,below,Higher population estimate incorporating private reserve census data.
+g011,False,False,insufficient_above,V,5,180000.0,180.0,32400000.0,32400000.0,0.0,5.0,5.0,5.0,below,Upper limit wild count with increased spotting frequency per individual.
+g011,False,False,insufficient_above,X,6,200000.0,250.0,50000000.0,50000000.0,0.0,6.0,6.0,6.0,above,Maximal population estimate using maximum observed pattern complexity metrics.
+g012,False,False,insufficient_below,K,1,68000.0,500.0,34000000.0,34000000.0,0.0,1.0,1.0,1.0,below,Lowest credible population count and minimal spot density per adult.
+g012,False,False,insufficient_below,M,2,100000.0,800.0,80000000.0,80000000.0,0.0,2.0,3.0,2.0,above,Moderate population figure with standard average patches per individual.
+g012,False,False,insufficient_below,Q,3,117000.0,1000.0,117000000.0,117000000.0,0.0,4.0,4.0,4.0,above,Current IUCN assessment population with one thousand spots per giraffe.
+g012,False,False,insufficient_below,R,4,150000.0,600.0,90000000.0,90000000.0,0.0,6.0,2.0,3.0,above,Historical maximum population assumption paired with lower spot definition.
+g012,False,False,insufficient_below,V,5,120000.0,1500.0,180000000.0,180000000.0,0.0,5.0,6.0,6.0,above,Robust population estimate combined with higher count including smaller pigmentation.
+g012,False,False,insufficient_below,X,6,110000.0,1200.0,132000000.0,132000000.0,0.0,3.0,5.0,5.0,above,Mid-range population count with density typical for Reticulated giraffes.
+g013,True,True,,K,1,70000.0,300.0,21000000.0,21000000.0,0.0,1.0,1.0,1.0,below,Lower bound IUCN population count with small patch density per subspecies.
+g013,True,True,,M,2,90000.0,400.0,36000000.0,36000000.0,0.0,2.0,2.0,2.0,below,Intermediate conservation estimate multiplied by average adult pattern count.
+g013,True,True,,Q,3,111000.0,500.0,55500000.0,55500000.0,0.0,3.0,3.0,3.0,above,Specific 2016 census figure combined with geometric surface estimation.
+g013,True,True,,R,4,120000.0,600.0,72000000.0,72000000.0,0.0,4.0,4.0,4.0,above,Optimistic population recovery numbers with larger spot counts for Reticulated types.
+g013,True,True,,V,5,150000.0,800.0,120000000.0,120000000.0,0.0,5.0,5.0,5.0,above,Upper historical range population with higher density counting including calving patches.
+g013,True,True,,X,6,200000.0,1000.0,200000000.0,200000000.0,0.0,6.0,6.0,6.0,above,Pre-decline maximum population estimates and maximum reasonable spot frequency.
+g014,True,True,,K,1,65000.0,150.0,9750000.0,9750000.0,0.0,1.0,1.0,1.0,below,Low population estimate accounting for declining wild numbers and coarser spot definitions.
+g014,True,True,,M,2,75000.0,200.0,15000000.0,15000000.0,0.0,2.0,2.0,2.0,below,Moderate wild population data with average patch counts for adult giraffes.
+g014,True,True,,Q,3,85000.0,250.0,21250000.0,21250000.0,0.0,3.0,3.0,3.0,below,Inclusion of captive breeding programs with standard melanin patch identification.
+g014,True,True,,R,4,100000.0,300.0,30000000.0,30000000.0,0.0,4.0,4.0,4.0,below,Higher historical population estimates combined with standard spot counting methodology.
+g014,True,True,,V,5,110000.0,400.0,44000000.0,44000000.0,0.0,5.0,5.0,5.0,above,Accounting for younger giraffes with denser spotting patterns in high-density reserves.
+g014,True,True,,X,6,120000.0,500.0,60000000.0,60000000.0,0.0,6.0,6.0,6.0,above,Upper bound population combining fine-grained spot counting including minor edges.
+g015,False,False,insufficient_below,K,1,50000.0,500.0,25000000.0,25000000.0,0.0,1.0,1.0,1.0,below,Conservative global population estimate with minimal spot density counts.
+g015,False,False,insufficient_below,M,2,68000.0,750.0,51000000.0,51000000.0,0.0,2.0,2.0,2.0,above,IUCN Red List population figure combined with average adult coat patterns.
+g015,False,False,insufficient_below,Q,3,80000.0,1000.0,80000000.0,80000000.0,0.0,3.0,3.0,3.0,above,Common zoological estimate for global population and mean spot count.
+g015,False,False,insufficient_below,R,4,100000.0,1200.0,120000000.0,120000000.0,0.0,4.0,4.0,4.0,above,Higher population recovery estimate with detailed spot counting methodology.
+g015,False,False,insufficient_below,V,5,120000.0,1500.0,180000000.0,180000000.0,0.0,5.0,5.0,5.0,above,Includes juvenile populations often excluded in strict adult counts with high density patterns.
+g015,False,False,insufficient_below,X,6,150000.0,2000.0,300000000.0,300000000.0,0.0,6.0,6.0,6.0,above,Upper bound population estimate documenting unmonitored regions and small spot variations.
+g016,False,False,insufficient_below,K,1,90000.0,700.0,63000000.0,63000000.0,0.0,1.0,1.0,1.0,above,Lower population census bound combined with estimations of fewer larger blotches on certain subspecies.
+g016,False,False,insufficient_below,M,2,95000.0,900.0,85500000.0,85500000.0,0.0,2.0,2.0,2.0,above,Conservative population count based on recent wild census data with average patch density.
+g016,False,False,insufficient_below,Q,3,100000.0,1100.0,110000000.0,110000000.0,0.0,3.0,3.0,3.0,above,Mid-range population estimate aligning with main conservation organization assessments.
+g016,False,False,insufficient_below,R,4,105000.0,1300.0,136500000.0,136500000.0,0.0,4.0,4.0,4.0,above,Inclusion of captive populations with moderate variation in coat pattern density.
+g016,False,False,insufficient_below,V,5,110000.0,1500.0,165000000.0,165000000.0,0.0,5.0,5.0,5.0,above,Upper population estimate applied to subspecies known for smaller and more numerous spots.
+g016,False,False,insufficient_below,X,6,115000.0,1700.0,195500000.0,195500000.0,0.0,6.0,6.0,6.0,above,Maximum plausible population density combined with high observed spot count variations.
+g017,True,True,,K,1,65000.0,350.0,22750000.0,22750000.0,0.0,1.0,1.0,1.0,below,Lower bound population census combined with conservative spot count per adult.
+g017,True,True,,M,2,80000.0,400.0,32000000.0,32000000.0,0.0,2.0,2.0,2.0,below,Moderate population estimate with average patch density observation.
+g017,True,True,,Q,3,110000.0,500.0,55000000.0,55000000.0,0.0,3.0,3.0,3.0,above,IUCN population census data multiplied by median spot count research.
+g017,True,True,,R,4,120000.0,600.0,72000000.0,72000000.0,0.0,4.0,4.0,4.0,above,Higher population estimate reflecting subspecies inclusion and average spot variance.
+g017,True,True,,V,5,150000.0,700.0,105000000.0,105000000.0,0.0,5.0,5.0,5.0,above,Upper population estimate with higher density spot count per individual.
+g017,True,True,,X,6,200000.0,800.0,160000000.0,160000000.0,0.0,6.0,6.0,6.0,above,Optimistic population revision combined with maximum observed spot count.

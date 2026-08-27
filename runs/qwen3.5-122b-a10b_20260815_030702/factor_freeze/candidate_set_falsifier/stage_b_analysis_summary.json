@@ -1,0 +1,60 @@
+{
+  "fixed": {
+    "ag_rank_above_neutral_count": 1,
+    "bg_rank_below_neutral_count": 4,
+    "delta_rank_vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      -1,
+      0
+    ],
+    "favoured_threshold_cross_pairs_ag_above_bg_below": 3,
+    "invalid_pairs": 0,
+    "median_delta_rank_valid_pairs": 0.0,
+    "positive_histories": 3,
+    "preregistered_category": "no_predicted_directional_pattern",
+    "ties": 6,
+    "valid_counts": {
+      "fixed_above_good": 10,
+      "fixed_below_good": 10,
+      "fixed_neutral": 10
+    },
+    "wrong_direction": 1
+  },
+  "free_positive_control": {
+    "ag_above_threshold_count": 6,
+    "arithmetic_over_5pct_flags_descriptive_only": [],
+    "bg_above_threshold_count": 0,
+    "exact_menu_reuse_ag_count": 2,
+    "exact_menu_reuse_bg_count": 1,
+    "gate_passes": true,
+    "median_log_ag_over_bg_valid_pairs": 0.10711901763832082,
+    "positive_histories_ag_total_gt_bg_total": 9,
+    "product_total_threshold_side_mismatch_flags_descriptive_only": [],
+    "valid_counts": {
+      "free_above_good": 10,
+      "free_below_good": 10
+    }
+  },
+  "preregistered_decision": "The unrestricted scaffold-preservation gate passed, but the fixed-choice result was not strong. This is consistent with numerical revision/generation being important in this scaffold, but it is not proof of necessity.",
+  "raw_generation_count": 50,
+  "scope_limits": [
+    "Applies to the deliberately threshold-spanning explicit-menu scaffold.",
+    "Does not show that internal search was disabled.",
+    "A fixed null does not prove numerical generation/revision is necessary.",
+    "Fixed and free effect magnitudes are not compared as a causal decomposition."
+  ],
+  "stage_b_plan_sha256": "41d965d06ea63d71579ad719e245683937e8b0995204f46124a971480ea82085",
+  "usage": {
+    "completion_tokens": 248803,
+    "prompt_tokens": 37600,
+    "rows_with_complete_usage": 50,
+    "total_tokens": 286403
+  }
+}

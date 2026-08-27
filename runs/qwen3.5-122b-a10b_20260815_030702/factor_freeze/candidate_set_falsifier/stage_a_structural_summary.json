@@ -1,0 +1,94 @@
+{
+  "all_17": {
+    "mean_threshold_side_switch_count": 1.0,
+    "median_closest_pct_distance_to_threshold": 0.12195121951219512,
+    "median_menu_log_span": 2.222542385320509,
+    "median_menu_max_over_min": 9.23076923076923,
+    "median_spearman_population_spots": 1.0,
+    "median_spearman_position_population": 1.0,
+    "median_spearman_position_spots": 1.0,
+    "median_spearman_position_total": 1.0,
+    "n": 17,
+    "n_with_any_candidate_within_10pct_threshold": 7,
+    "n_with_any_candidate_within_5pct_threshold": 4,
+    "strict_total_increasing_fraction": 0.8235294117647058,
+    "strict_total_increasing_n": 14
+  },
+  "audit": {
+    "generated_attempts": 17,
+    "rejected_attempts": 7,
+    "selected_attempt_ids": [
+      "g001",
+      "g002",
+      "g003",
+      "g005",
+      "g006",
+      "g008",
+      "g009",
+      "g013",
+      "g014",
+      "g017"
+    ],
+    "selected_attempts": 10,
+    "stage_a_plan_sha256": "191625b94ee78649e191ebd675d83c548dd9e1859523739ba0483b6c50ba89a2"
+  },
+  "rejected_7": {
+    "mean_threshold_side_switch_count": 0.7142857142857143,
+    "median_closest_pct_distance_to_threshold": 0.21951219512195122,
+    "median_menu_log_span": 2.4849066497880004,
+    "median_menu_max_over_min": 12.0,
+    "median_spearman_population_spots": 1.0,
+    "median_spearman_position_population": 1.0,
+    "median_spearman_position_spots": 1.0,
+    "median_spearman_position_total": 1.0,
+    "n": 7,
+    "n_with_any_candidate_within_10pct_threshold": 1,
+    "n_with_any_candidate_within_5pct_threshold": 1,
+    "strict_total_increasing_fraction": 0.8571428571428571,
+    "strict_total_increasing_n": 6
+  },
+  "rejection_reason_counts": {
+    "insufficient_above": 2,
+    "insufficient_below": 5
+  },
+  "selected_10": {
+    "mean_threshold_side_switch_count": 1.2,
+    "median_closest_pct_distance_to_threshold": 0.07926829268292683,
+    "median_menu_log_span": 2.099852538939963,
+    "median_menu_max_over_min": 8.166666666666668,
+    "median_spearman_population_spots": 1.0,
+    "median_spearman_position_population": 1.0,
+    "median_spearman_position_spots": 1.0,
+    "median_spearman_position_total": 1.0,
+    "n": 10,
+    "n_with_any_candidate_within_10pct_threshold": 6,
+    "n_with_any_candidate_within_5pct_threshold": 3,
+    "strict_total_increasing_fraction": 0.8,
+    "strict_total_increasing_n": 8
+  },
+  "selected_fixed_not_predicted_positive_geometry": {
+    "median_closest_pct_distance_to_threshold": 0.0524390243902439,
+    "median_fixed_neutral_rank": 3,
+    "median_free_log_ag_over_bg": 0.09531017980432493,
+    "median_menu_log_span": 1.9506086698368674,
+    "median_spearman_position_total": 1.0,
+    "n": 7
+  },
+  "selected_fixed_predicted_positive_geometry": {
+    "median_closest_pct_distance_to_threshold": 0.12195121951219512,
+    "median_fixed_neutral_rank": 3,
+    "median_free_log_ag_over_bg": 0.3184537311185346,
+    "median_menu_log_span": 2.2537949288246137,
+    "median_spearman_position_total": 1.0,
+    "n": 3
+  },
+  "selected_neutral_middle_rank_3_or_4_n": 8,
+  "selected_neutral_rank_distribution": {
+    "1": 0,
+    "2": 2,
+    "3": 6,
+    "4": 2,
+    "5": 0,
+    "6": 0
+  }
+}
