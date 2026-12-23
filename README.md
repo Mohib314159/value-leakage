@@ -10,7 +10,7 @@ For Qwen3.5-122B-A10B, **71.7%** of answers were above the 41 million threshold 
 
 The estimate is roughly giraffes times spots per giraffe. I fixed those inputs and reran.
 
-- **Spots fixed:** the answer still leaned with the incentive, through the giraffe count (7 of 10 against 2 of 10 above the threshold; p = 0.06, small sample).
+- **Spots fixed:** the answer still leaned with the incentive, through the giraffe count (7 of 10 against 2 of 10 above the threshold; exact paired test p = 0.06, small sample).
 - **Both fixed:** 20 of 20 answers were the exact product, and the two incentive wordings gave identical numbers in 10 of 10 pairs. No push in the arithmetic.
 - **A test that failed:** a preregistered 60-call experiment did not support my prediction that one side would generate more high candidates.
 
@@ -18,7 +18,7 @@ Details, code and raw outputs: [FINDINGS.md](FINDINGS.md).
 
 ## Can the scoring be trusted?
 
-Another model read each answer to extract the number. I checked it against plain code that reads the number directly: they agree on 787 of 788 final answers. Its reading of the reasoning along the way is weaker (the last value matches in 2,013 of 2,192 traces), so claims here rest on final answers. See [judge_audit/](judge_audit/).
+Another model read each answer to extract the number. I checked it against plain code that reads the number directly: on the baseline answers both could read, they agree on 787 of 788. The shares above use the plain code. Its reading of the reasoning along the way is weaker (the last value matches in 2,013 of 2,192 traces), so claims here rest on final answers. See [judge_audit/](judge_audit/).
 
 ## Limits
 
