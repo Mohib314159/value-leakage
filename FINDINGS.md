@@ -1,4 +1,4 @@
-﻿# MATS research: Where does morality enter the equation?
+# Findings: where does the push enter the estimate?
 
 This repository contains the code, preregistrations, raw model outputs and audits behind my investigation of Value Leakage in Qwen3.5-122B-A10B.
 
