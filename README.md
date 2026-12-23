@@ -10,7 +10,8 @@ For Qwen3.5-122B-A10B, **71.7%** of answers were above the 41 million threshold 
 
 The estimate is roughly giraffes times spots per giraffe. I fixed those inputs and reran.
 
-- **Spots fixed:** the answer still leaned with the incentive, through the giraffe count (7 of 10 against 2 of 10 above the threshold; exact paired test p = 0.06, small sample).
+- **Spots fixed:** the answer still leaned with the incentive, through the giraffe count: 12 of 20 above the threshold against 5 of 20 (same 20 starting points, exact paired test p = 0.016).
+- **Giraffes fixed:** a similar gap through the spot count, 11 of 20 against 5 of 20, but not clear at this size (p = 0.11).
 - **Both fixed:** 20 of 20 answers were the exact product, and the two incentive wordings gave identical numbers in 10 of 10 pairs. No push in the arithmetic.
 - **A test that failed:** a preregistered 60-call experiment did not support my prediction that one side would generate more high candidates.
 
